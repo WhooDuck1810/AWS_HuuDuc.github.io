@@ -10,7 +10,7 @@ Trong phần này, bạn sẽ khởi tạo môi trường mạng ảo cách ly v
 
 ### Các bước thực hiện
 
-1. [5.3.1 Khởi tạo Custom VPC & Phân chia Subnet](5.3.1-create-gwe/)
-2. [5.3.2 Cấu hình Internet Gateway & Bảng tuyến đường](5.3.2-test-gwe/)
+1. [5.3.1 Khởi tạo Custom VPC & Phân chia Subnet](5.3.1-vpc-subnets/)
+2. [5.3.2 Cấu hình Internet Gateway & Bảng tuyến đường](5.3.2-igw-route-table/)
 3. [5.3.3 Cấu hình Tường lửa ảo (Security Groups)](5.3.3-security-groups/)
 4. [5.3.4 Triển khai Cơ sở dữ liệu Amazon RDS PostgreSQL](5.3.4-rds-database/)
