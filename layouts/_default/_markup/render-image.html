@@ -1,0 +1,12 @@
+{{- /* Link page images by their full address. Hugo's built-in version writes a path
+       that starts with the site folder, and canonifyURLs then adds that folder again. */ -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $src := .Destination -}}
+{{- if not $u.IsAbs -}}
+  {{- with .PageInner.Resources.Get $u.Path -}}
+    {{- $src = .Permalink -}}
+    {{- with $u.RawQuery }}{{ $src = printf "%s?%s" $src . }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+<img src="{{ $src | safeURL }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }}>
+{{- /**/ -}}

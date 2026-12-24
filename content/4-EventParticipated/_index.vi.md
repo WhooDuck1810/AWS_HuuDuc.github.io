@@ -10,7 +10,7 @@ Trong suốt quá trình thực hiện dự án Tracker Maintenance và tìm hi�
 
 Dưới đây là tóm tắt sự kiện em đã tham dự:
 
-### [Event 1: AWS Agentic AI Build Week (AABW)](4.1-Event1/)  
+### [Event 1: AWS Agentic AI Build Week (AABW)](4.1-event1/)  
 &emsp;**Nội dung chính:** Tổng kết 24 giờ Hackathon xây dựng sản phẩm AI thực tế. Phân tích các dự án nổi bật ứng dụng Agentic AI (như S.H.E.P.H.E.R.D, Signal Scout, SA Professional App) cùng các bài học đắt giá về làm việc nhóm, tối ưu chi phí Cloud (FinOps) và quản lý rủi ro bảo mật.  
 &emsp;**Thời gian:** 27/07/2026  
 &emsp;**Địa điểm:** Tầng 26, Tòa nhà Bitexco Financial Tower, Số 02 Hải Triều, Phường Sài Gòn, TP. Hồ Chí Minh  
